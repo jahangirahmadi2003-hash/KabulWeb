@@ -9,6 +9,7 @@
   <title>کابل‌وب | بازار افغانستان و جهان</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="grok_1792508896312.jpg" type="image/jpeg" />
+  <link rel="manifest" href="manifest.json">
 </head>
 <body class="intro-active">
 
@@ -231,5 +232,13 @@
 
   <script type="module" src="script.js"></script>
   <script type="module" src="js/public-extra.js"></script>
+  <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js")
+        .catch(error => console.error(error));
+    });
+  }
+  </script>
 </body>
 </html>

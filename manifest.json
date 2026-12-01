@@ -1,0 +1,22 @@
+{
+  "id": "/KabulWeb/",
+  "name": "KabulWeb | کابل‌وب",
+  "short_name": "کابل‌وب",
+  "description": "بازار افغانستان و جهان؛ کاریابی، آموزش، خدمات و اخبار",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "icons": [
+    {
+      "src": "./grok_1792508896312.jpg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
